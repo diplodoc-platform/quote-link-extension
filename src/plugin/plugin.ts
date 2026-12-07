@@ -104,9 +104,8 @@ export const quoteLinkPlugin = (md: MarkdownIt) => {
                     continue;
                 }
 
-                nextTextToken.content = nextTextToken.content.slice(res.pos);
-
                 if (res.attrs[QUOTE_LINK_ATTR]?.length) {
+                    nextTextToken.content = nextTextToken.content.slice(res.pos);
                     linkMatch.openToken.attrSet(QUOTE_LINK_ATTR, res.attrs[QUOTE_LINK_ATTR][0]);
                 }
             }
