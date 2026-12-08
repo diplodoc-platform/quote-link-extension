@@ -181,6 +181,12 @@ describe('Quote link extension - plugin', () => {
         );
     });
 
+    it('should preserve attributes after a regular link in a blockquote', () => {
+        const markup = '> [Link](/page){.custom} text';
+
+        expect(html(markup)).toBe(new MarkdownIt().render(markup));
+    });
+
     it('should render simple quote without link', () => {
         expect(html('> quote text')).toBe(
             dd`
