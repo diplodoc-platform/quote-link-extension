@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.0.1](https://github.com/diplodoc-platform/quote-link-extension/compare/v1.0.0...v1.0.1) (2026-12-08)
+
+
+### Bug Fixes
+
+* **plugin:** preserve attribute text after regular links in blockquotes ([#56](https://github.com/diplodoc-platform/quote-link-extension/issues/56)) ([9da2a9f](https://github.com/diplodoc-platform/quote-link-extension/commit/9da2a9fd99cb0c962aa2286bb4f2fcf2e4f9c6ca))
+
 ## [1.0.0](https://github.com/diplodoc-platform/quote-link-extension/compare/v0.1.8...v1.0.0) (2026-11-26)
 
 
